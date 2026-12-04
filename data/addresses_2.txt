@@ -1,0 +1,51 @@
+id;address
+1;P.O. Box 30197-00100, Nairobi GPO, Nairobi
+2;P.O. Box 40100-00100, Kenyatta Avenue, Nairobi
+3;P.O. Box 14267-00800, Westlands, Nairobi
+4;P.O. Box 24701-00502, Karen, Nairobi
+5;P.O. Box 66827-00800, Sarit Centre, Westlands, Nairobi
+6;P.O. Box 10548-00400, Tom Mboya Street, Nairobi
+7;P.O. Box 72117-00200, City Square, Nairobi
+8;P.O. Box 53844-00200, Upper Hill, Nairobi
+9;P.O. Box 19002-00501, Jomo Kenyatta International Airport, Nairobi
+10;P.O. Box 43844-00100, Thika Road, Kahawa, Nairobi
+11;P.O. Box 2145-00606, Village Market, Gigiri, Nairobi
+12;P.O. Box 1543-00618, Ruaraka, Nairobi
+13;P.O. Box 90200-80100, Mombasa GPO, Mombasa
+14;P.O. Box 84321-80100, Moi Avenue, Mombasa
+15;P.O. Box 34120-80118, Nyali, Mombasa
+16;P.O. Box 81234-80100, Digo Road, Mombasa
+17;P.O. Box 1204-80108, Kilifi Town, Kilifi
+18;P.O. Box 512-80200, Malindi, Kilifi
+19;P.O. Box 105-80400, Ukunda, Kwale
+20;P.O. Box 1920-40100, Kisumu GPO, Kisumu
+21;P.O. Box 3245-40100, Oginga Odinga Street, Kisumu
+22;P.O. Box 789-40105, Maseno, Kisumu
+23;P.O. Box 1240-20100, Nakuru GPO, Nakuru
+24;P.O. Box 4560-20100, Kenyatta Avenue, Nakuru
+25;P.O. Box 890-20117, Naivasha, Nakuru
+26;P.O. Box 2100-30100, Eldoret GPO, Uasin Gishu
+27;P.O. Box 3900-30100, Uganda Road, Eldoret, Uasin Gishu
+28;P.O. Box 1120-01000, Thika, Kiambu
+29;P.O. Box 432-00900, Kiambu Town, Kiambu
+30;P.O. Box 62000-00200, Juja, Kiambu
+31;P.O. Box 231-00232, Ruiru, Kiambu
+32;P.O. Box 540-10100, Nyeri GPO, Nyeri
+33;P.O. Box 189-10101, Karatina, Nyeri
+34;P.O. Box 702-60200, Meru Town, Meru
+35;P.O. Box 415-60100, Embu Town, Embu
+36;P.O. Box 910-90100, Machakos Town, Machakos
+37;P.O. Box 312-00206, Kiserian, Kajiado
+38;P.O. Box 678-00242, Kitengela, Kajiado
+39;P.O. Box 1450-50100, Kakamega Town, Kakamega
+40;P.O. Box 880-50200, Bungoma Town, Bungoma
+41;P.O. Box 330-20200, Kericho Town, Kericho
+42;P.O. Box 490-40200, Kisii Town, Kisii
+43;P.O. Box 275-70100, Garissa Town, Garissa
+44;P.O. Box 180-60300, Isiolo Town, Isiolo
+45;P.O. Box 610-30200, Kitale, Trans Nzoia
+46;P.O. Box 520-10400, Nanyuki, Laikipia
+47;P.O. Box 340-20500, Narok Town, Narok
+48;P.O. Box 210-10300, Kerugoya, Kirinyaga
+49;P.O. Box 150-80300, Voi, Taita Taveta
+50;P.O. Box 95-80500, Lamu Town, Lamu
