@@ -1,3 +1,14 @@
 .venv/
 __pycache__/
 *.py[cod]
+
+*.tif
+*.TIF
+*.zip
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.html
