@@ -12,3 +12,5 @@ __pycache__/
 *.prj
 *.cpg
 *.html
+
+cache/
