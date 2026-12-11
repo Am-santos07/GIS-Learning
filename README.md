@@ -1,35 +1,24 @@
-# GIS-Learning
+﻿# Oloolua Forest Interactive GIS Map & Spatial Analysis
 
-A collection of hands-on Jupyter notebooks covering core vector GIS workflows in Python using **Shapely**, **GeoPandas**, and **Pandas**. The exercises progress from constructing primitive geometries and GeoDataFrames to geocoding, input validation, and spatial querying using Kenyan administrative and landmark datasets[cite: 1, 2, 3, 4, 5].
+An interactive web map and geospatial data pipeline for **Oloolua Forest**, spanning the Karen side in Nairobi County and the Oloolua/Ngong side in Kajiado North Sub-county.
 
-## Repository Structure
+## Project Overview
+* **Spatial Extraction & Geoprocessing (ollolua forest.ipynb):** Extracts boundary polygons, internal trail networks, waterways, and rail corridors from OpenStreetMap via osmnx, reprojects layers to **WGS 84 / UTM Zone 37S (EPSG:32737)** for metric area calculation (~541.5 ha mapped across core OSM polygons), and splits the reserve along a 20 m Standard Gauge Railway (SGR) buffer into distinct management blocks.
+* **Multi-Layer GeoPackage (oloolua_forest.gpkg):** Stores cleaned vector layers (orest_blocks, oads_and_trails, sgr_railway, waterways) ready for desktop GIS workflows in QGIS or ArcGIS Pro.
+* **Interactive Web Map (index.html / oloolua_interactive_map.html):** Built with olium over Esri Satellite Imagery and Esri Street Map basemaps, featuring toggleable layers, click-to-inspect coordinate popups (LatLngPopup), and categorized markers with visitor guidance.
 
-| Notebook | Topic | Key Concepts & Functions |
-| :--- | :--- | :--- |
-| **`01_geodataframe_creation.ipynb`** | Creating GeoDataFrames | Converting tabular lat/lon coordinates with `gpd.points_from_xy()`, building `Polygon` layers row-by-row vs. from dictionaries, and setting CRS (`EPSG:4326`)[cite: 1]. |
-| **`02_geocoding_and_joins.ipynb`** | Geocoding & Table Joins | Batch geocoding Kenyan addresses (`addresses.txt`) via the Photon geocoder, joining attributes with `.join()`, exporting to GeoPackage (`.gpkg`), and plotting[cite: 2]. |
-| **`03_shapely_geometries.ipynb`** | Shapely Geometry Basics | Creating 2D/3D `Point`, `LineString`, `LinearRing`, and `Polygon` objects (including interior holes), checking `.is_valid`, and computing `.length`, `.area`, `.centroid`, `.buffer()`, `.convex_hull`, and `.envelope`[cite: 3]. |
-| **`04_geometry_helper_functions.ipynb`** | Defensive GIS Functions | Writing reusable wrapper functions (`create_point_geometry`, `create_line_geometry`, `create_polygon_geometry`, `get_centroid`, `get_area`, `get_length`) with `isinstance()` and `assert` input validation[cite: 4]. |
-| **`05_spatial_queries_and_boundaries.ipynb`** | Spatial Predicates & Boundaries | Testing point-in-polygon relationships using `.within()` and `.contains()`, loading GeoJSON boundary data (`ken_admin1.geojson`), filtering for Vihiga County, and overlaying vector layers[cite: 5]. |
+## Mapped Feature Categories
+1. **Natural & Historical Landmarks:** Oloolua Waterfall, Mau Mau Caves, Giant Bamboo Grove & Rest Point, Papyrus Swamp & Old Quarry, and Suspension Bridge & Wooden Watchtower.
+2. **Visitor Facilities & Access Gates:** Main Gate (KIPRE / Karen Road Entrance), Forest Line Road Gate (Kajiado North), Ushirika Road Access Gate, Designated Picnic Grounds, and Overnight Campsite.
+3. **Conservation & Community Zones (KFS & CFA):** Oloolua Forest Station (KFS / Oloolua Youth Guardians CFA Base), Indigenous Tree Nursery, Beekeeping Apiaries, and Reforestation & Perimeter Fence Zones.
+4. **Trail & SGR Infrastructure:** 5 km / 10 km Trail Loop Junction and SGR Railway Corridor & Underpass Crossing.
 
-## Prerequisites & Setup
+## Repository Contents
+* ollolua forest.ipynb — Jupyter Notebook containing the end-to-end OSM extraction, CRS reprojection, block splitting, and Folium map generation code.
+* oloolua_forest.gpkg — Projected GeoPackage (EPSG:32737) containing all extracted vector layers.
+* index.html & oloolua_interactive_map.html — Standalone interactive Leaflet/Folium web map.
+* oloolua_preview.png — Static overview map of the forest blocks, trails, SGR corridor, and waterways.
 
-### Dependencies
-* Python 3.9+
-* `geopandas`
-* `shapely`
-* `pandas`
-* `matplotlib`
-* `geopy` (required by `geopandas.tools.geocode`)
-
-### Installation
-Clone the repository and install the required packages in a virtual environment:
-
-```bash
-git clone [https://github.com/Am-santos07/GIS-Learning.git](https://github.com/Am-santos07/GIS-Learning.git)
-cd GIS-Learning
-
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-pip install geopandas shapely pandas matplotlib geopy jupyter
+## Tech Stack
+* **Python 3.11:** osmnx, geopandas, shapely, pandas, olium, matplotlib, contextily
+* **Coordinate Reference Systems:** EPSG:32737 (WGS 84 / UTM Zone 37S) for spatial analysis; EPSG:4326 (WGS 84) for web rendering.
