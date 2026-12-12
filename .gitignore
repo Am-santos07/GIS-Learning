@@ -3,3 +3,7 @@ cache/
 __pycache__/
 .ipynb_checkpoints/
 *.tmp
+
+data/
+
+data/
